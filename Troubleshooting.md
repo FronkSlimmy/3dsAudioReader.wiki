@@ -1,0 +1,5 @@
+- **No sound:** dump the DSP firmware, then reopen the app.
+- **No books or music:** check the folders in Settings. Files must be directly inside them.
+- **Book will not open:** it may have DRM or be damaged.
+- **Comic page will not show:** resize the images smaller. Only JPG and PNG work.
+- **Old icon or cover:** reinstall the app; delete `/reader/.data` to rebuild covers (this also resets your places).
